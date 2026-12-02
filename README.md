@@ -56,6 +56,7 @@
 | [0912-sort-an-array](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/0912-sort-an-array/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [1122-relative-sort-array](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1122-relative-sort-array/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1386-cinema-seat-allocation/) | Medium |
@@ -138,6 +139,7 @@
 | [0705-design-hashset](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/0705-design-hashset/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1122-relative-sort-array](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1122-relative-sort-array/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
@@ -190,6 +192,7 @@
 | [1096-brace-expansion-ii](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
@@ -289,6 +292,7 @@
 | [0922-sort-array-by-parity-ii](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1122-relative-sort-array](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1122-relative-sort-array/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
@@ -374,6 +378,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1096-brace-expansion-ii](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
+| [1202-smallest-string-with-swaps](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -389,6 +394,7 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -494,4 +500,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/adityaprakash8419-blip/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 <!---LeetCode Topics End-->
